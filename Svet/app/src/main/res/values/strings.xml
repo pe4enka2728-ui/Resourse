@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Светофор</string>
+    <string name="red">Красный</string>
+    <string name="yellow">Жёлтый</string>
+    <string name="green">Зелёный</string>
+    <string name="auto">Авто</string>
+    <string name="stop">Стоп</string>
+    <string name="countdown_format">%1$d с</string>
+</resources>
